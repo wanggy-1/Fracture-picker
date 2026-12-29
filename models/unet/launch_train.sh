@@ -1,0 +1,21 @@
+python train.py \
+  --in_ch 1 \
+  --num_classes 3 \
+  --sample_shape "256, 256" \
+  --labeled_x base_dir/dataset/train/input \
+  --labeled_y base_dir/dataset/train/label \
+  --val_x base_dir/dataset/valid/input \
+  --val_y base_dir/dataset/valid/label \
+  --test_x base_dir/test/input \
+  --test_y base_dir/test/label \
+  --out_dir base_dir/checkpoints/unet \
+  --epochs 500 \
+  --batch 8 \
+  --device cuda:4 \
+  --lr 3e-4 \
+  --weight_decay 1e-4 \
+  --num_workers 4 \
+  --base_ch 32 \
+  --dropout 0.0 \
+  --no-amp \
+  --scnp_w 3
