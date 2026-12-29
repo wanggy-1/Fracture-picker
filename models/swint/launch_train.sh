@@ -1,0 +1,21 @@
+python train.py \
+  --backbone        swint \
+  --swint_size      tiny \
+  --num_classes     3 \
+  --sample_shape    "256,256" \
+  --labeled_x base_dir/dataset/train/input \
+  --labeled_y base_dir/dataset/train/label \
+  --val_x base_dir/dataset/valid/input \
+  --val_y base_dir/dataset/valid/label \
+  --test_x base_dir/test/input \
+  --test_y base_dir/test/label \
+  --out_dir base_dir/checkpoints/swint \
+  --epochs          500 \
+  --batch           8 \
+  --lr              3e-4 \
+  --encoder_lr_scale 1.0 \
+  --weight_decay    1e-4 \
+  --scnp_w          3 \
+  --num_workers     4 \
+  --device          cuda:7 \
+  --amp
